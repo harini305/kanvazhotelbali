@@ -1,0 +1,9 @@
+/node_modules
+/.next
+.env*
+.vercel
+*.log
+# Kept on the computer only: audit, plans, owner questions, image and test tools
+/docs
+/scripts
+/content-review.md
